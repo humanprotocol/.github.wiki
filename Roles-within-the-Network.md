@@ -1,15 +1,7 @@
-
-
-The protocol consists of 2 layers:
-
-The Routing Layer - responsible for routing jobs to the best workers
-
-The Execution Layer - the place where work is completed, verified and compensated
-
-Within the Routing and Execution layers are different network actors (Operators) who are responsible for providing specialized services.  The actors are members of the community who are rewarded for their contribution. The operator roles are defined below:
+Within the protocol there a number of different network actors (Operators) who are responsible for providing specialized services.  These actors are typically members of the community, who are rewarded for their contribution. The operator roles are defined below:
 
 ### Job Launcher
-Acts as the entry point into the HUMAN ecosystem.  This server is run and maintained by members of the community.  They are able to provide specialized services and are ranked in a leader board.
+Acts as the entry point into the HUMAN ecosystem.  This server is run and maintained by members of the community.  They are able to provide specialized services to launch different types of jobs and are ranked in a leader board.
 
 ### Exchange Oracle
 Responsible for distributing tasks to workers and receiving their responses.
