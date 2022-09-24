@@ -6,10 +6,10 @@ The Execution Layer - the place where work is completed, verified and compensate
 
 Within each of these layers are different network actors (Operators) who are responsible for providing specialized services.  The operator roles are:
 
-Job Launcher - Acts as the entry point into the HUMAN ecosystem.  This server is run and maintained by members of the community.  They are able to provide specialized services and are ranked in a leaderboard.
+###Job Launcher - Acts as the entry point into the HUMAN ecosystem.  This server is run and maintained by members of the community.  They are able to provide specialized services and are ranked in a leaderboard.
 
-Exchange Oracle - Responsible for distributing tasks to workers and receiving their responses.
+###Exchange Oracle - Responsible for distributing tasks to workers and receiving their responses.
 
-Recording Oracle - Responsible for validating worker responses.  The exact logic behind the validation will depend on the specific job type.
+###Recording Oracle - Responsible for validating worker responses.  The exact logic behind the validation will depend on the specific job type.
 
-Reputation Oracle - Responsible for maintaining a reputation score for each worker and paying workers for properly performed tasks.
+###Reputation Oracle - Responsible for maintaining a reputation score for each worker and paying workers for properly performed tasks.
