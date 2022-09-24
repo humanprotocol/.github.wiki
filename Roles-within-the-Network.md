@@ -1,4 +1,4 @@
-Welcome to the HUMAN Protocol, a multi-chain infrastructure platform that allows you to tokenize, validate and compensate human labor. 
+
 
 The protocol consists of 2 layers:
 
