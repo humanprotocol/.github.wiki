@@ -1,9 +1,6 @@
 ### Job Creation
-1. A Job is submitted to the Job Launcher
-2. The Job launcher processes the job and creates an on-chain escrow contract that contains the job details and the job fee (HMT).  The Job now goes into a “Pending” state and a Job creation event is emitted.
-
-### Job Routing
-Before a job is sent to worker pool, the job launcher will make a query to The Graph in order to determine which is the best chain to launch the job on.
+1. A Job requester submits a Job, attaches the dataset and payment for the Job Fee.
+2. The Job launcher receives and processes the job.  It will first determine the best chain to launch the job to and then create an on-chain escrow contract that contains the job details and the job fee (HMT).  The Job now goes into a “Pending” state and a Job creation event is emitted.
 
 ### Job Distribution
 3. An Exchange Oracle detects this event and checks to see if the job is in a pending state, if it is it will claim the job.
